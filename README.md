@@ -1,16 +1,19 @@
-## Hi there 👋
+## Hi, gangsters.
 
-<!--
-**Tigrics-off/Tigrics-off** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Tigriс, a mentally ill school student who's bored. I mostly work at low levels of abstraction and hate Java and poorly optimized software.
 
-Here are some ideas to get you started:
+Full House:
+* Language: Assembly (x86), C
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* Interests:
+  * OS dev, Kernel, Low-level optimization
+
+  * Engine dev
+ 
+  * "Toys" dev
+
+That`s all. (this string written without Google Translete)
+\
+\
+\
+👍
